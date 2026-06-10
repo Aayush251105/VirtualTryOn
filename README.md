@@ -101,4 +101,9 @@ npm run dev
 This project is for research and commercial prototyping. Please refer to the [FASHN VTON license](https://github.com/fashn-AI/fashn-vton-1.5/blob/main/LICENSE) for model usage restrictions.
 
 ---
+
+### Co-contributors
+- Anuran Basu (https://github.com/Backstreet-05)
+
+---
 *Built with ❤️ for the future of Fashion AI.*
